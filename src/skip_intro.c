@@ -10,6 +10,10 @@
  * - New game intro cutscenes -> GL MM lobby (with all SM abilities/items)
  * - First lair entrance cutscene -> GL MM lobby
  *
+ * Compatible with ProxyBK's SkipIt mod (no overlapping patches).
+ * Ability unlocks are done here since we skip SM entirely and
+ * SkipIt's Bottles hooks won't fire without visiting SM.
+ *
  * clearScoreStates() runs during file selection (before transitionToMap),
  * so flags/abilities set here survive the map load.
  */
@@ -57,6 +61,10 @@ static void init_new_game_state(void) {
     fileProgressFlag_set(FILEPROG_A7_NEAR_PUZZLE_PODIUM_TEXT, 1);
     fileProgressFlag_set(FILEPROG_16_STOOD_ON_JIGSAW_PODIUM, 1);
     fileProgressFlag_set(FILEPROG_17_HAS_HAD_ENOUGH_JIGSAW_PIECES, 1);
+
+    // Skip Bottles' note door tutorial near the 50-note door
+    ability_unlock(ABILITY_13_1ST_NOTEDOOR);
+    fileProgressFlag_set(FILEPROG_99_PAST_50_NOTE_DOOR_TEXT, 1);
 
     // Pre-collect all 6 Spiral Mountain honeycombs (+1 health bar)
     honeycombscore_set(HONEYCOMB_13_SM_STUMP, 1);

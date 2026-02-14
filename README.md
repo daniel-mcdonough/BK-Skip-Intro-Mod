@@ -2,14 +2,15 @@
 
 A mod for Banjo-Kazooie Recompiled that skips intro cutscenes and starts new games directly in Grunty's Lair.
 
+Compatible with ProxyBK's SkipIt mod.
+
 ## Features
 
-- Skips all new game intro cutscenes
-- Starts new games in Grunty's Lair (MM lobby) instead of Spiral Mountain
-- Automatically unlocks all Spiral Mountain abilities
+- Starts new games directly in Grunty's Lair (MM lobby)
 - Pre-collects all 6 Spiral Mountain honeycombs (+1 health bar)
-- Skips the first lair entrance cutscene
 - Skips first-time jigsaw puzzle dialogues
+- Skips Bottles' note door tutorial
+- Skips the first lair entrance cutscene
 
 ## Acknowledgments
 
