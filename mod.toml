@@ -1,0 +1,19 @@
+[manifest]
+id = "bk_skip_intro"
+version = "1.0.0"
+display_name = "Skip Intro & Tutorial"
+description = "Skips the new game intro cutscene and Bottles' tutorial. All Spiral Mountain abilities are automatically unlocked."
+short_description = "Skip intro cutscene and Bottles' tutorial"
+authors = [ "derp" ]
+game_id = "bk"
+minimum_recomp_version = "1.0.0"
+dependencies = []
+optional_dependencies = []
+native_libraries = []
+
+[inputs]
+elf_path = "build/mod.elf"
+mod_filename = "bk_skip_intro"
+func_reference_syms_file = "BanjoRecompSyms/bk.us.rev0.syms.toml"
+data_reference_syms_files = [ "BanjoRecompSyms/bk.us.rev0.datasyms.toml" ]
+additional_files = []
