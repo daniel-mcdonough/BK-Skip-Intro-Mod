@@ -1,0 +1,7 @@
+{
+    "name": "Skip_Intro",
+    "version_number": "1.0.0",
+    "website_url": "",
+    "description": "Skips all intro cutscenes and starts new games directly in Grunty's Lair with all SM abilities and honeycombs.",
+    "dependencies": []
+}
