@@ -2,8 +2,8 @@
 id = "bk_skip_intro"
 version = "1.0.0"
 display_name = "Skip Intro & Tutorial"
-description = "Skips the new game intro cutscene and Bottles' tutorial. All Spiral Mountain abilities are automatically unlocked."
-short_description = "Skip intro cutscene and Bottles' tutorial"
+description = "Skips all intro cutscenes and starts new games directly in Grunty's Lair. Unlocks all Spiral Mountain abilities, collects all SM honeycombs, and skips first-time dialogues."
+short_description = "Skip intro and start in Grunty's Lair"
 authors = [ "derp" ]
 game_id = "bk"
 minimum_recomp_version = "1.0.0"
