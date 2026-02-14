@@ -54,6 +54,11 @@ static void unlock_all_sm_abilities(void) {
     mapSpecificFlags_set(SM_SPECIFIC_FLAG_C, 1);
     mapSpecificFlags_set(SM_SPECIFIC_FLAG_F, 1);
 
+    // Skip first-time jigsaw puzzle dialogs in Grunty's Lair
+    fileProgressFlag_set(FILEPROG_A7_NEAR_PUZZLE_PODIUM_TEXT, 1);
+    fileProgressFlag_set(FILEPROG_16_STOOD_ON_JIGSAW_PODIUM, 1);
+    fileProgressFlag_set(FILEPROG_17_HAS_HAD_ENOUGH_JIGSAW_PIECES, 1);
+
     abilitiesUnlocked = 1;
 }
 
