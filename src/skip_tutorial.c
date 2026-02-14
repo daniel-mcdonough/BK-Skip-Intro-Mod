@@ -15,6 +15,7 @@
 // Not declared in functions.h but present in the symbol file.
 extern void ability_setHasUsed(enum ability_used ability);
 extern void fileProgressFlag_set(enum file_progress_e index, s32 set);
+extern void honeycombscore_set(enum honeycomb_e indx, s32 val);
 
 #define ACTOR_12B_TUTORIAL_BOTTLES  0x12B
 
@@ -58,6 +59,14 @@ static void unlock_all_sm_abilities(void) {
     fileProgressFlag_set(FILEPROG_A7_NEAR_PUZZLE_PODIUM_TEXT, 1);
     fileProgressFlag_set(FILEPROG_16_STOOD_ON_JIGSAW_PODIUM, 1);
     fileProgressFlag_set(FILEPROG_17_HAS_HAD_ENOUGH_JIGSAW_PIECES, 1);
+
+    // Pre-collect all 6 Spiral Mountain honeycombs (+1 health bar)
+    honeycombscore_set(HONEYCOMB_13_SM_STUMP, 1);
+    honeycombscore_set(HONEYCOMB_14_SM_WATERFALL, 1);
+    honeycombscore_set(HONEYCOMB_15_SM_UNDERWATER, 1);
+    honeycombscore_set(HONEYCOMB_16_SM_TREE, 1);
+    honeycombscore_set(HONEYCOMB_17_SM_COLLIWOBBLE, 1);
+    honeycombscore_set(HONEYCOMB_18_SM_QUARRIES, 1);
 
     abilitiesUnlocked = 1;
 }
