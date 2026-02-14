@@ -2,9 +2,9 @@
 id = "bk_skip_intro"
 version = "1.0.0"
 display_name = "Skip Intro & Tutorial"
-description = "Skips all intro cutscenes and starts new games directly in Grunty's Lair. Unlocks all Spiral Mountain abilities, collects all SM honeycombs, and skips first-time dialogues."
+description = "Skips all intro cutscenes and starts new games directly in Grunty's Lair. Unlocks all Spiral Mountain abilities, collects all SM honeycombs, and skips first-time dialogues. Compatible with ProxyBK's SkipIt."
 short_description = "Skip intro and start in Grunty's Lair"
-authors = [ "derp" ]
+authors = [ "WishyWashyBanjo" ]
 game_id = "bk"
 minimum_recomp_version = "1.0.0"
 dependencies = []
@@ -16,4 +16,4 @@ elf_path = "build/mod.elf"
 mod_filename = "bk_skip_intro"
 func_reference_syms_file = "BanjoRecompSyms/bk.us.rev0.syms.toml"
 data_reference_syms_files = [ "BanjoRecompSyms/bk.us.rev0.datasyms.toml" ]
-additional_files = []
+additional_files = [ "thumb.png" ]
